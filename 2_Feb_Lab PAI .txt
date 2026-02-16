@@ -1,0 +1,127 @@
+		===Class Method===
+
+
+print(".....OOPs in python.....\n\n")
+
+class Student:
+    def data(self):
+        self.name = input("Enter your Name: ")
+        self.age = int(input("Enter your Age : "))
+    def display(self):
+        print("\nEntered Name:",(self.name))
+        print("Entered Age;",(self.age))
+        
+s1 = Student()
+s1.data()
+s1.display()
+
+===============================================================================================================================================
+
+print(".....OOPs in python.....\n\n")
+
+class Student:
+    def data(self, name ,age):
+        self.name = name
+        self.age = age
+    def display(self):
+        print("\nEntered Name:",(self.name))
+        print("Entered Age;",(self.age))
+        
+s1 = Student()
+s1.data('DHRUV MAHAJAN','19')
+s1.display()
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+Declare, Define and use function having:
+	1. Arguments and return value
+	2. Arguments and NO return value
+	3. No Agruments and return value
+	4. No Agruments and No return value
+
+===============================================================================================================================================
+
+#Contructor Function : No need to call explicitly, it happens when object of its name are declared & define & parameters assigned......
+
+===============================================================================================================================================
+
+print(".....OOPs in python.....\n\n")
+
+class Faculty:
+    def data(self):
+        self.name = input ("Enter the name of Faculty: ")
+        self.salary = int(input("Enter the salary obtained: "))
+        self.subject = input ("Enter the subject assigned: ")
+    def display(self):
+        print("\nFaculty Name:",(self.name))
+        print("Salary obtained:",(self.salary))
+        print("subject assigned:",(self.subject))
+        
+    def greet(self):
+        print("\nGood Morning Thank you for providing the information! Have a great Day...",self.name)
+        
+s1 = Faculty()
+s1.data()
+s1.display()
+s1.greet()
+
+===============================================================================================================================================
+
+print(".....OOPs in python.....\n\n")
+
+class Faculty:
+    def data(self):
+        self.name = input ("Enter the name of Faculty: ")
+        self.salary = int(input("Enter the salary obtained: "))
+        self.subject = input ("Enter the subject assigned: ")
+    def display(self):
+        print("\nFaculty Name:",(self.name))
+        print("Salary obtained:",(self.salary))
+        print("subject assigned:",(self.subject))
+        
+    def greet(self):
+        print("\nGood Morning Thank you for providing the information! Have a great Day...",self.name)
+        
+    def salaryEvalution(self):
+        if self.salary >= 10000:
+            print("status : Good")
+        else:
+            print("Status : Bad")
+            
+        
+s1 = Faculty()
+s1.data()
+s1.display()
+s1.salaryEvalution()
+s1.greet()
+
+===============================================================================================================================================
+
+print(".....OOPs in python.....\n\n")
+
+class Faculty:
+    def data(self, name, salary, subject):
+        self.name = name
+        self.salary = salary
+        self.subject = subject
+    def display(self):
+        print("\nFaculty Name:",(self.name))
+        print("Salary obtained:",(self.salary))
+        print("subject assigned:",(self.subject))
+        
+    def greet(self):
+        print("\nGood Morning Thank you for providing the information! Have a great Day...",self.name)
+        
+    def salaryEvalution(self):
+        if self.salary >= 10000:
+            print("status : Good")
+        else:
+            print("Status : Bad")
+            
+        
+f1 = Faculty()
+f1.data("DHRUV MAHAJAN",50000,"PAI")
+f1.display()
+f1.salaryEvalution()
+f1.greet()
+
+==============================================================================================================================================================================================================================================================================================
